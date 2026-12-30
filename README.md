@@ -68,7 +68,7 @@ git clone https://github.com/elnurrain7/simple-chatbot.git
 ### 2. Navigate into the project directory
 
 ```bash
-cd agentic-chatbot
+cd simple-chatbot
 ```
 
 ### 3. Create a virtual environment
